@@ -13,11 +13,11 @@ jobs:
   unit-test:
     name: Check unit test
     timeout-minutes: 30
-    runs-on: macos-26
+    runs-on: xcode-27
     env:
       SIMULATOR_NAME: "iPhone 17"
-      SIMULATOR_OS: "26.5"
-      XCODE_VERSION: "26.6"
+      SIMULATOR_OS: "27.2"
+      XCODE_VERSION: "27.3"
 
     steps:
       - name: Set Xcode

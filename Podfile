@@ -1,4 +1,4 @@
-platform :ios, '14.0'
+platform :ios, '15.0'
 
 target 'material-carthage-ios' do
 
@@ -8,7 +8,7 @@ target 'material-carthage-ios' do
 
         config.build_settings['ENABLE_BITCODE'] = 'YES'
 
-        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '14.0'
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
 
         # Xcode's module verifier rejects the double-quoted includes in
         # CocoaPods-generated umbrella headers of legacy pods (MotionAnimator, etc.)
